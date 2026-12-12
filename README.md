@@ -1,6 +1,6 @@
 # homebrew-heatsync
 
-homebrew tap for [heatsync-tui](https://github.com/mellen9999/heatsync-tui): heat-sorted live multichat in the terminal — twitch, kick and youtube (read-only). macos and linux.
+homebrew tap for [heatsync-tui](https://github.com/mellen9999/heatsync-tui): live multichat in the terminal — twitch, kick and youtube, real emotes, vim keys. macos and linux.
 
 ## install
 
