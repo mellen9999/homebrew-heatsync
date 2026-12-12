@@ -5,10 +5,11 @@ homebrew tap for [heatsync-tui](https://github.com/mellen9999/heatsync-tui): liv
 ## install
 
 ```sh
-brew tap mellen9999/heatsync
-brew install heatsync-tui
+brew install mellen9999/heatsync/heatsync-tui
 heatsync-tui --version
 ```
+
+use the full name: it taps and installs in one step. (a bare `brew install heatsync-tui` after `brew tap` is refused by current homebrew until you run `brew trust mellen9999/heatsync`.)
 
 builds from source with rust, so the first install takes a few minutes. update: `brew update && brew upgrade heatsync-tui`
 
