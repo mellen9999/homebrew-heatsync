@@ -11,13 +11,8 @@ heatsync-tui --version
 
 use the full name: it taps and installs in one step. (a bare `brew install heatsync-tui` after `brew tap` is refused by current homebrew until you run `brew trust mellen9999/heatsync`.)
 
-builds from source with rust, so the first install takes a few minutes. update: `brew update && brew upgrade heatsync-tui`
+apple silicon gets the release's own binary, so it installs in seconds. intel macs and linux build from source with rust, so the first install there takes a few minutes. update: `brew update && brew upgrade heatsync-tui`
 
 ## maintainers
 
-after a new heatsync-tui release:
-
-```sh
-scripts/bump.sh 0.15.2
-git commit -am "heatsync-tui 0.15.2" && git push
-```
+the formula is written by heatsync-tui's `packaging/taps.sh` at each release (`sh packaging/taps.sh push`); change it there, not here. every push runs `.github/workflows/test.yml`, which installs it on macos and linux.

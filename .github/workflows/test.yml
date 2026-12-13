@@ -1,0 +1,20 @@
+# installs what is pushed, the way a user does: apple silicon takes the release binary, linux builds the source
+name: test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@1f8e202ffddf94def7f42f6fa3a482e821489f9c # 2026.07.10.1
+      - run: brew install mellen9999/heatsync/heatsync-tui
+      - run: brew test mellen9999/heatsync/heatsync-tui
+      - run: heatsync-tui --version
