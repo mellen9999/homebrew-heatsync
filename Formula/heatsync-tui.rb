@@ -2,25 +2,25 @@
 class HeatsyncTui < Formula
   desc "Live multichat in the terminal: twitch, kick and youtube, real emotes, vim keys"
   homepage "https://heatsync.org"
-  version "0.20.25"
+  version "0.20.26"
   license "MIT"
   head "https://github.com/mellen9999/heatsync-tui.git", branch: "main"
 
   # apple silicon: the release's own binary, no rust and no compile. everywhere else: the tagged source
   on_macos do
     on_arm do
-      url "https://github.com/mellen9999/heatsync-tui/releases/download/v0.20.25/heatsync-tui-aarch64-macos"
-      sha256 "666ff7884b71244692d37a41225eafe52d96cf9cd5884937c382297ca3c50b1f"
+      url "https://github.com/mellen9999/heatsync-tui/releases/download/v0.20.26/heatsync-tui-aarch64-macos"
+      sha256 "84108f152939495d6705b957126d053beddeb8dafed9e6da9e30f275133e3f22"
     end
     on_intel do
-      url "https://github.com/mellen9999/heatsync-tui/archive/refs/tags/v0.20.25.tar.gz"
-      sha256 "5fa4d5c7e0a7426a38e678f102b60e709578577bc9069a6bb4f5a9226c7f2c31"
+      url "https://github.com/mellen9999/heatsync-tui/archive/refs/tags/v0.20.26.tar.gz"
+      sha256 "7edae39c1bfd09bde47c2b27fde5e0ffd13620bf28c3c8aec50dc8e66e037901"
       depends_on "rust" => :build
     end
   end
   on_linux do
-    url "https://github.com/mellen9999/heatsync-tui/archive/refs/tags/v0.20.25.tar.gz"
-    sha256 "5fa4d5c7e0a7426a38e678f102b60e709578577bc9069a6bb4f5a9226c7f2c31"
+    url "https://github.com/mellen9999/heatsync-tui/archive/refs/tags/v0.20.26.tar.gz"
+    sha256 "7edae39c1bfd09bde47c2b27fde5e0ffd13620bf28c3c8aec50dc8e66e037901"
     depends_on "rust" => :build
   end
 
